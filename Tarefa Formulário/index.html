@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 10 - Formulário</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cadastro">
+<h1>Formulário de Cadastro</h1>
+<form>
+  <label for="nome">Nome:</label>
+    <input type="text" 
+    name="nome" 
+    id="nome"
+    placeholder="Digite o seu nome"
+    autofocus
+    size="30"
+    maxlength="25"
+    required>
+    <br><br>
+
+    <label for="horarioEntrevista">Horário da entrevista:</label>
+    <input type="time" 
+    name="horarioEntrevista" 
+    id="horarioEntrevista">
+    <br><br>
+
+    <label for="Site">Site Pessoal:</label>
+    <input type="url" 
+    name="Site" 
+    id="Site"
+    value="http://www.uol.com.br">
+    <br><br>
+
+    <label for="telefone">Telefone:</label>
+    <input type="tel" 
+    name="telefone" 
+    id="telefone"
+    placeholder="99999-9999"
+    pattern="[0-9]{5}-[0-9]{4}">
+
+    <label for="telefone1">Telefone1:</label>
+    <input type="tel" 
+    name="telefone1" 
+    id="telefone1"
+    placeholder="99 99999-9999"
+    pattern="[0-9]{2} [0-9]{5}-[0-9]{4}">
+    <br><br>
+
+    <label for="experiencia">Experiência:</label>
+    <input list="experiencia">
+    <datalist id="experiencia">
+        <option value="Menos de 1 ano">Novato</option>
+        <option value="Entre 2 e 5 anos">Pleno</option>
+        <option value="Mais de 5 anos">Senior</option>
+    </datalist>
+    <br><br>
+
+    <label for="DataNascimento">Data de Nascimento:</label>
+    <input type="date" 
+    name="DataNascimento" 
+    id="DataNascimento"
+    min="1950-01-01"
+    max="2002-01-01">
+    <br><br>
+
+    <label for="idade">Idade:</label>
+    <input type="number" 
+    name="idade" 
+    id="idade"
+    min="18"
+    max="50">
+    <br><br>
+
+    <label for="maioridade"></label>
+    <input type="checkbox" 
+    name="maioridade" 
+    id="maioridade"> Maior de idade
+    <br><br>
+
+    <label for="sexo">Sexo:</label>
+    <br>
+    <input
+     type="radio" 
+     name="sexo" 
+     id="sexoF" 
+     value="F" checked>Feminino
+    <input 
+    type="radio" 
+    name="sexo" 
+    id="sexoM" 
+    value="M" checked>Masculino
+    <br><br>
+
+    <label for="info">Conhecimento em Informática</label>
+    <select name="info" id="info" size="3" multiple>
+        <option value="win">Windows</option>
+        <option value="word">Word</option>
+        <option value="excel">Excel</option>
+        <option value="internet">Internet</option>
+    </select>
+    <br><br>
+
+    <label for="tempo">Tempo de experiência na área:</label>
+    <input type="range" name="tempo" id="tempo">
+    <br><br>
+
+    <label for="arquivo">Arquivo:</label>
+    <input type="file" name="arquivo" id="arquivo" accept=".docx">
+    <br><br>
+
+    <label for="cor">Selecione uma cor:</label>
+    <input type="color" name="cor" id="cor">
+    <br><br>
+
+    <label for="senha">Senha:</label>
+    <input type="password" name="senha" id="senha">
+    <br><br>
+
+
+    <input type="submit" value="Enviar" class="botoes">
+    <input type="reset" value="Limpar" class="botoes">
+    <br><br>
+
+    
+    
+
+
+
+</form>
+</div>
+
+
+
+</body>
+</html> 

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terceira Fase – Copa do Brasil 2021</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+ 
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      padding: 30px 16px;
+    }
+ 
+    table {
+      border-collapse: collapse;
+      width: 560px;
+      border: 1px solid #bbb;
+    }
+ 
+    td, th {
+      border: 1px solid #bbb;
+      text-align: center;
+      font-size: 13px;
+      padding: 5px 8px;
+    }
+ 
+    /* ── Cabeçalhos principais ── */
+    .titulo {
+      background-color: #c69e26;
+      font-weight: bold;
+      font-size: 16px;
+      letter-spacing: 1px;
+      padding: 8px;
+    }
+ 
+    .sub-header {
+      background-color: #323953;
+      color: #fff;
+      font-weight: bold;
+      font-size: 12px;
+      padding: 6px;
+    }
+ 
+    /* ── Rodapé ── */
+    .rodape {
+      background-color: #c69e26;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 8px;
+    }
+ 
+    /* ── Célula CH (rotacionada) ── */
+    .ch {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        color: #fff;
+        background-color: #323953;
+        font-weight: bold;
+        font-size: 11px;
+        width: 26px;
+        padding: 6px 4px;
+    }
+ 
+    /* ── Linha de Pênaltis ── */
+    .penaltis {
+      color: #E06666;
+      font-style: italic;
+      font-size: 12px;
+      padding: 3px;
+    }
+ 
+    /* ── Fundo alternado das linhas de dados ── */
+    .row-branco td { background-color: #eeeeee; }
+    .row-azul   td { background-color: #CFE2F3; }
+ 
+    /* Garante que a célula CH herde o fundo colorido, não o da linha */
+    
+ 
+    .linha-azul {background-color: #CFE2F3;}
+    .linha-branca { background-color: #eeeeee; }
+    .G61 {background-color: #707070;
+        font-weight: bold;}
+    .G62 {background-color: #FFC000;
+        font-weight: bold;}
+    .G63{background-color: #a87309;
+        font-weight: bold;}
+    .G64{background-color: rgb(252, 83, 22);
+        font-weight: bold;}
+    .G65{background-color: red;
+        font-weight: bold;}
+    .G66{background-color: rgb(153, 205, 75);
+        font-weight: bold;}
+    .G67{background-color: rgb(21, 142, 21);
+        font-weight: bold;}
+    .G68{background-color: #00B0F0;
+        font-weight: bold;}
+    .G69{background-color: #2E75B6;
+        font-weight: bold;}
+    .G70{background-color: rgb(138, 41, 229);
+        font-weight: bold;}
+    .G71{background-color: #bbb;
+        font-weight: bold;}
+    .G72{background-color: rgb(251, 214, 167);
+        font-weight: bold;}
+    .G73{background-color: yellow;
+        font-weight: bold;}
+    .G74{background-color: rgb(231, 99, 226);
+        font-weight: bold;}
+    .G75{background-color:rgb(122, 190, 122);
+        font-weight: bold;}
+    .G76{background-color: #628fb9;
+        font-weight: bold;}
+    
+  </style>
+</head>
+<body>
+ 
+<table>
+ 
+  <!-- CABEÇALHO -->
+  <tr>
+    <td colspan="5" class="titulo">TERCEIRA FASE</td>
+  </tr>
+  <tr>
+    <th class="sub-header"></th>
+    <th class="sub-header">Chave</th>
+    <th class="sub-header">Data</th>
+    <th class="sub-header">Hora</th>
+    <th class="sub-header">Mandante</th>
+  </tr>
+  <!-- linha vazia de espaçamento como no original -->
+  <tr><td colspan="5" style="padding:3px; background:#fff; border:none;"></td></tr>
+ 
+  <!-- ══════════════════ CH 1 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 1</td>
+    <td class="G61" rowspan="3">G61</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">Remo PA</td>
+    </tr>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Atlético MG</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 2 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 2</td>
+    <td class="G62" rowspan="3">G62</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Cruzeiro MG</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>Juazeirense BA</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 3 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 3</td>
+    <td class="G63" rowspan="3">G63</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">América MG</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Criciúma SC</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 4 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH4</td>
+    <td class="G64" rowspan="3">G64</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">4 de Julho PI</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>São Paulo SP</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 5 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 5</td>
+    <td class="G65" rowspan="3">G65</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">Fortaleza CE</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Ceará CE</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 6 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 6</td>
+    <td class="G66" rowspan="3">G66</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Cianorte PR</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>Santos SP</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 7 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 7</td>
+    <td class="G67" rowspan="3">G67</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">Chapecoense SC</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>ABC RN</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 8 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 8</td>
+    <td class="G68" rowspan="3">G68</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Boavista RJ</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>Vasco da Gama RJ</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 9 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 9</td>
+    <td class="G69" rowspan="3">G69</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">Grêmio RS</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Brasiliense DF</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 10 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 10</td>
+    <td class="G70" rowspan="3">G70</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Vitória BA</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>Internacional RS</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 11 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 11</td>
+    <td class="G71" rowspan="3">G71</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">Vila Nova GO</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Bahia BA</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 12 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 12</td>
+    <td class="G72" rowspan="3">G72</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Corinthians SP</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>Atlético GO</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 13 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 13</td>
+    <td class="G73" rowspan="3">G73</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">CRB AL</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Palmeiras SP</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 14 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 14</td>
+    <td class="G74" rowspan="3">G74</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Avaí SC</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td>
+    <td>00:00</td>
+    <td>Athletico PR</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 15 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 15</td>
+    <td class="G75" rowspan="3">G75</td>
+    <td class="linha-azul">02/jun</td>
+    <td class="linha-azul">00:00</td>
+    <td class="linha-azul">Coritiba PR</td>
+  </tr>
+  <tr class="row-azul">
+    <td>09/jun</td><td>00:00</td><td>Flamengo RJ</td>
+  </tr>
+  <tr class="row-azul">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- ══════════════════ CH 16 ══════════════════ -->
+  <tr>
+    <td class="ch" rowspan="3">CH 16</td>
+    <td class="G76" rowspan="3">G76</td>
+    <td class="linha-branca">02/jun</td>
+    <td class="linha-branca">00:00</td>
+    <td class="linha-branca">Fluminense RJ</td>
+  </tr>
+  <tr class="row-branco">
+    <td>09/jun</td><td>00:00</td><td>RB Bragantino SP</td>
+  </tr>
+  <tr class="row-branco">
+    <td colspan="4" class="penaltis">Pênaltis</td>
+  </tr>
+ 
+  <!-- linha vazia de espaçamento -->
+  <tr><td colspan="5" style="padding:3px; background:#fff; border:none;"></td></tr>
+ 
+  <!-- RODAPÉ -->
+  <tr>
+    <td colspan="5" class="rodape">Tabela da Copa do Brasil 2021</td>
+  </tr>
+ 
+</table>
+ 
+</body>
+</html>
